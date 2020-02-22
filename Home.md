@@ -1,1 +1,1 @@
-Welcome to the Flutter wiki!
+Welcome to the Burning Friday Flutter wiki!
