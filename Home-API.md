@@ -31,7 +31,7 @@
 
 Home 화면을 구성하는 구좌들은 1차 스펙 기준으로 다음과 같다.
 
-|   name   |    type    |
+|   name   |    rowType    |
 |:---------|:-----------|
 | 인기 영상 | HotVideo |
 | 추천 영상 | ~~Editors Pick~~ -> Recommended |
@@ -85,6 +85,10 @@ none
 #### Success
 ```
 // TBD
+
+앞서 논의된 rowType 순서를 전달.
+index 붙여서 줄것인가? 
+개발하면서 편한 방향으로.
 ```
 
 #### Error
