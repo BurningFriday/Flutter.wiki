@@ -8,12 +8,12 @@ Home 화면에서 요청할 API spec에 대해 다루는 문서
 ## Index
 
 **Home 화면에 진입 시 요청할 API 목록**
-- [Home API](https://github.com/BurningFriday/Flutter/wiki/Home-API/_edit#home-api)
-- [VideoList API 모음](https://github.com/BurningFriday/Flutter/wiki/Home-API/_edit#video-api-%EB%AA%A8%EC%9D%8C)
-- [ChannelList API](https://github.com/BurningFriday/Flutter/wiki/Home-API/_edit#channellist-api)
+- [Home API](https://github.com/BurningFriday/Flutter/wiki/Home-API#home-api)
+- [VideoList API 모음](https://github.com/BurningFriday/Flutter/wiki/Home-API#video-api-%EB%AA%A8%EC%9D%8C)
+- [ChannelList API](https://github.com/BurningFriday/Flutter/wiki/Home-API#channellist-api)
 
 **Home 화면에서 사용자 인터렉션으로 인해 요청이 필요한 API 목록**
-- [Tag API](https://github.com/BurningFriday/Flutter/wiki/Home-API/_edit#tag-api)
+- [Tag API](https://github.com/BurningFriday/Flutter/wiki/Home-API#tag-api)
 
 <br/><br/>
 
