@@ -133,7 +133,9 @@ none
 GET /hotvideo
 GET /recommendedvideo
 GET /recentvideo
-GET /tagbasedvideo  // 로그인 / 미로그인 시 모두 요청한다.
+GET /tagbasedvideo  
+- 로그인 시 로그인한 사용자 기반의 태그 영상 리스트
+- 미로그인 시 로컬 단말에 설정된 태그 영상 리스트
 ```
 
 <br/>
@@ -198,7 +200,124 @@ none
 
 현재 홈 화면의 **인기 채널** 구좌에서만 사용 논의됨.
 
+<br/>
+
+### 1. URL
+
+```
+// TBD
+
+GET /channels
+```
+
+<br/>
+
+### 2. Parameters
+
+#### Path Parameter
+
+```
+// TBD
+```
+
+#### URL Parameter 
+
+```
+// TBD
+```
+
+#### Data Params
+```
+none
+```
+
+<br/>
+
+### 3. Simple Call
+
+```
+// TBD
+```
+
+<br/>
+
+### 4. Response
+
+#### Success
+```
+// TBD
+```
+
+#### Error
+```
+// TBD
+```
+
+<br/><br/><br/>
 
 
+## Tag API
 
+### Overview
+
+사용자가 홈 화면 영역의 태그 필터를 수정한 경우 호출하는 API
+
+로그인한 상태에서만 요청.
+
+<br/>
+
+### 1. URL
+
+```
+// TBD
+
+GET /tag
+```
+
+<br/>
+
+### 2. Parameters
+
+#### Path Parameter
+
+```
+// TBD
+```
+
+#### URL Parameter 
+
+```
+// TBD
+```
+
+#### Data Params
+```
+none
+```
+
+<br/>
+
+### 3. Simple Call
+
+```
+// TBD
+```
+
+<br/>
+
+### 4. Response
+
+#### Success
+```
+// TBD
+```
+
+#### Error
+```
+// TBD
+```
+
+<br/><br/><br/>
+
+  
 
