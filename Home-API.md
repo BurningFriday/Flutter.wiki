@@ -1,15 +1,21 @@
-2020.05.09 API 스펙 회의
+> _2020.05.09 API spec 회의_ 
+
+
+Home 화면에서 요청할 API spec에 대해 다루는 문서
 
 <br/>
 
 ## Index
+
+**Home 화면에 진입 시 요청할 API 목록**
 - [Home API](https://github.com/BurningFriday/Flutter/wiki/Home-API/_edit#home-api)
 - [VideoList API 모음](https://github.com/BurningFriday/Flutter/wiki/Home-API/_edit#video-api-%EB%AA%A8%EC%9D%8C)
 - [ChannelList API](https://github.com/BurningFriday/Flutter/wiki/Home-API/_edit#channellist-api)
 
+**Home 화면에서 사용자 인터렉션으로 인해 요청이 필요한 API 목록**
+- [Tag API](https://github.com/BurningFriday/Flutter/wiki/Home-API/_edit#tag-api)
 
-<br/>
-<br/>
+<br/><br/>
 
 
 ## Home API
@@ -34,14 +40,13 @@ Home 화면을 구성하는 구좌들은 1차 스펙 기준으로 다음과 같�
 | 최근 영상 | RecentlyVideo |
 | 태그 기반 영상 | TagBasedVideo |
 
-
-
 <br/>
 
 ### 1. URL
 
 ```
 // TBD
+
 GET /home
 ```
 
@@ -49,20 +54,22 @@ GET /home
 
 ### 2. Parameters
 
-#### - Path Parameter
+#### Path Parameter
 
 ```
 // TBD
 ```
 
-#### - URL Parameter 
+#### URL Parameter 
 
 ```
 // TBD
 ```
 
-#### - Data Params
+#### Data Params
+```
 none
+```
 
 <br/>
 
@@ -76,29 +83,17 @@ none
 
 ### 4. Response
 
-#### - Success
+#### Success
 ```
 // TBD
 ```
 
-
-#### - Error
+#### Error
 ```
 // TBD
 ```
 
 <br/><br/><br/>
-
-
-
-
-
-
-
-
-
-
-
 
 
 
@@ -114,7 +109,13 @@ none
 
 홈 화면 및 랭킹/검색화면 등에서, **Video List**를 가져오는 API들의 집합
 
-API url은 각 용도별로 모두 다르지만, response는 일관성 있게 내려주어야 하므로 본 section에서 한번에 다루도록 함.
+홈 화면에서는 각 구좌별로 이 API들을 요청하여 Video List를 받아온다.
+
+여기에 명시된 API url은 각 용도별로 모두 다르지만, response는 일관성 있게 내려주도록 함.
+- ViewType
+- Video List 
+
+우선 본 section에서 한번에 다루고, 상세 스펙은 추후 분리하여 별도 문서로 작성.
 
 |   name   |    type    |
 |:---------|:-----------|
@@ -123,6 +124,7 @@ API url은 각 용도별로 모두 다르지만, response는 일관성 있게 �
 | 최근 영상 | RecentlyVideo |
 | 태그 기반 영상 | TagBasedVideo |
 
+<br/>
 
 ### 1. URL
 
@@ -131,7 +133,7 @@ API url은 각 용도별로 모두 다르지만, response는 일관성 있게 �
 GET /hotvideo
 GET /recommendedvideo
 GET /recentvideo
-GET /tagbasedvideo
+GET /tagbasedvideo  // 로그인 / 미로그인 시 모두 요청한다.
 ```
 
 <br/>
@@ -151,7 +153,9 @@ GET /tagbasedvideo
 ```
 
 #### - Data Params
+```
 none
+```
 
 <br/>
 
@@ -168,6 +172,10 @@ none
 #### - Success
 ```
 // TBD
+
+요청한 영상 리스트와, 
+노출할 리스트의 ViewType을 내려준다. 
+(Todo : ViewType 스펙 협의 필요)
 ```
 
 
@@ -182,15 +190,14 @@ none
 
 
 
+## ChannelList API 모음
 
+### Overview
 
+홈 화면 및 랭킹/검색화면 등에서, **Channel List**를 가져오는 API들의 집합
 
+현재 홈 화면의 **인기 채널** 구좌에서만 사용 논의됨.
 
-
-
-
-
-## ChannelList API
 
 
 
