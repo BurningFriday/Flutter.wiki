@@ -7,12 +7,12 @@
 ## Index
 
 **Home 화면에 진입 시 요청할 API 목록**
-- [Home API](https://github.com/BurningFriday/Flutter/wiki/Home-API#home-api)
-- [VideoList API 모음](https://github.com/BurningFriday/Flutter/wiki/Home-API#video-api-%EB%AA%A8%EC%9D%8C)
-- [ChannelList API](https://github.com/BurningFriday/Flutter/wiki/Home-API#channellist-api-%EB%AA%A8%EC%9D%8C)
+- [Home API](https://github.com/BurningFriday/Flutter/wiki/Home-API#home-api) : 홈 화면 진입 시 화면 구성 순서를 요청하는 API
+- [VideoList API 모음](https://github.com/BurningFriday/Flutter/wiki/Home-API#video-api-%EB%AA%A8%EC%9D%8C) : 홈 화면의 각 구좌별 Video List를 요청하는 API 모음.
+- [ChannelList API](https://github.com/BurningFriday/Flutter/wiki/Home-API#channellist-api-%EB%AA%A8%EC%9D%8C) : 홈 화면의 각 구좌별 Channel List를 요청하는 API 모음
 
 **Home 화면에서 사용자 인터렉션으로 인해 요청이 필요한 API 목록**
-- [Tag API](https://github.com/BurningFriday/Flutter/wiki/Home-API#tag-api)
+- [Tag API](https://github.com/BurningFriday/Flutter/wiki/Home-API#tag-api) : 홈 화면을 구성하는 태그 구좌의 필터 변경을 요청하는 API
 
 <br/><br/>
 
