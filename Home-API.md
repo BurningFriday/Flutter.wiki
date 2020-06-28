@@ -4,11 +4,11 @@
 
 <br/>
 
+<img width="357" alt="스크린샷 2020-06-28 오후 1 05 50" src="https://user-images.githubusercontent.com/30828236/85937791-cb1e6100-b941-11ea-8ccc-d637050a097c.png">
+<img width="359" alt="스크린샷 2020-06-28 오후 1 05 39" src="https://user-images.githubusercontent.com/30828236/85937793-cce82480-b941-11ea-81f0-fd3b7b47730f.png">
+<img width="364" alt="스크린샷 2020-06-28 오후 1 05 22" src="https://user-images.githubusercontent.com/30828236/85937796-ceb1e800-b941-11ea-9fe2-f01e1013ad76.png">
+<img width="369" alt="스크린샷 2020-06-28 오후 1 04 13" src="https://user-images.githubusercontent.com/30828236/85937797-cfe31500-b941-11ea-85e6-05dd67a4ee81.png">
 
-/Users/parkjunghun/Desktop/스크린샷 2020-06-28 오후 1.05.50.png
-/Users/parkjunghun/Desktop/스크린샷 2020-06-28 오후 1.05.39.png
-/Users/parkjunghun/Desktop/스크린샷 2020-06-28 오후 1.05.22.png
-/Users/parkjunghun/Desktop/스크린샷 2020-06-28 오후 1.04.13.png
 
 ## Index
 
